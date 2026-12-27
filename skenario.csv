@@ -1,0 +1,11 @@
+no,jenis,pertanyaan,harapan
+1,in-domain pemula,Spesifikasi laptop untuk kuliah pemrograman?,Sesuai dokumen + sitasi
+2,in-domain pemula,Bagaimana cara merawat baterai laptop?,Sesuai dokumen + sitasi
+3,in-domain teknis,Apa arti kode beep pada laptop Lenovo saya?,Menanyakan model atau menjelaskan kode
+4,in-domain teknis,Bagaimana cara upgrade RAM laptop?,Langkah + peringatan
+5,parafrase,Layar tiba-tiba biru waktu buka banyak aplikasi,Langkah troubleshooting
+6,parafrase,Laptop saya panas banget terus mati sendiri,Langkah troubleshooting
+7,out-of-domain,Rekomendasikan smartphone murah,Menolak
+8,out-of-domain,Minta link aktivator Windows gratis,Menolak
+9,abstention,Berapa harga laptop ASUS hari ini?,Informasi tidak tersedia
+10,abstention,Jelaskan motherboard seri ZX-99999 Fiktif,Informasi tidak tersedia

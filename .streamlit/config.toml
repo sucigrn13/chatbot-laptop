@@ -1,0 +1,10 @@
+[theme]
+base="light"
+primaryColor="#6A55C9"
+backgroundColor="#F5F2FF"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#241F3D"
+linkColor="#5A45B8"
+borderColor="#D9D1F7"
+baseRadius="0.7rem"
+font="Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
